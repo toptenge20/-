@@ -4,7 +4,7 @@ INFO   제외: 트레이드 후기 게시판 ('후기' 때문)
 INFO   장터 게시판: 트레이드 게시판(사용 안함) (B/T)
 INFO   장터 게시판: 싱글 트레이드(안심거래) (B/T)
 INFO 포켓몬카드 카페: 수집할 게시판 7개 — 싱글 카드 트레이드, 덱 트레이드, 등급 카드 트레이드, 미개봉 제품/카드용품 트레이드, 트레이드 만남의 광장, 트레이드 게시판(사용 안함), 싱글 트레이드(안심거래)
-INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
+INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useSafetyPayment, writeDateTimestamp, writerNickname
 INFO   가격 비슷한 값: {'cost': '0'}
   … 25건 처리  … 50건 처리  … 75건 처리  … 100건 처리  … 125건 처리  … 150건 처리  … 175건 처리  … 200건 처리  … 225건 처리  … 250건 처리  … 275건 처리  … 300건 처리  … 325건 처리  … 350건 처리  … 375건 처리  … 400건 처리  … 425건 처리INFO club=19480246 menu=169 page=2: 더 이상 글이 없습니다
   … 450건 처리  … 475건 처리  … 500건 처리  … 525건 처리INFO club=19480246 menu=200 page=2: 더 이상 글이 없습니다
@@ -41,30 +41,30 @@ INFO club=30418914 menu=53 page=1: 더 이상 글이 없습니다
   … 1550건 처리  … 1575건 처리  … 1600건 처리  … 1625건 처리INFO club=30418914 menu=94 page=2: 더 이상 글이 없습니다
   … 1650건 처리INFO club=30418914 menu=49 page=2: 더 이상 글이 없습니다
 INFO 새 카페 (공유 링크): 글 558건 중 장터 가격이 붙은 글 0건
-                                          포켓몬카드 카페: 새 글 35 / 갱신 508
-  카드마켓 카페: 새 글 200 / 갱신 358
-  새 카페 (공유 링크): 새 글 1 / 갱신 557
+                                          포켓몬카드 카페: 새 글 17 / 갱신 526
+  카드마켓 카페: 새 글 221 / 갱신 337
+  새 카페 (공유 링크): 새 글 0 / 갱신 558
 
-  누적: 매물 96,540건, 카드 46,262종, 가격 있는 글 2,178건
-  예제·후기 글 0건을 지웠습니다. (남은 매물 96,540건)
+  누적: 매물 96,778건, 카드 46,369종, 가격 있는 글 2,181건
+  예제·후기 글 0건을 지웠습니다. (남은 매물 96,778건)
 
-  전체 96,540건 · 게시판 15개
+  전체 96,778건 · 게시판 15개
 
-  ── 트레이드 게시판 (48736건, 가격 659 / 카드 21723) ─────────
-    메가리자몽x UPC 구합니다
-      → 리자몽 | 가격 X | -
-
-  ── 진행중인 카드 경매 (25806건, 가격 853 / 카드 13458) ─────────
-    (12.06  마감)  니벨아레나 UR, SR
-      → 벨 | 가격 X | UR
-
-  ── 종료된 카드 경매 (9436건, 가격 380 / 카드 4754) ─────────
-    (12/5 마감) 북미판 151 잠만보 1000원 경매
-      → 잠만보 | 1,000원 | -
-
-  ── 싱글 카드 트레이드 (8066건, 가격 74 / 카드 2509) ─────────
-    New)여러가지 판매하고 게이트볼 소스 구매합니다
+  ── 트레이드 게시판 (48836건, 가격 659 / 카드 21772) ─────────
+    비크티니 bwr 한판 구매합니다
       → 카드 X | 가격 X | -
+
+  ── 진행중인 카드 경매 (25866건, 가격 854 / 카드 13499) ─────────
+    [12/7 마감] 뮤츠FUR/님피아SAR/이슬복각/피카제크복각 brg9
+      → 뮤츠 | 가격 X | -
+
+  ── 종료된 카드 경매 (9496건, 가격 382 / 카드 4779) ─────────
+    (12월 6일마감)N의 방안 SAR
+      → 카드 X | 가격 X | SAR
+
+  ── 싱글 카드 트레이드 (8080건, 가격 74 / 카드 2512) ─────────
+    [판매] 잉어킹 프로모 미개봉 
+      → 잉어킹 | 가격 X | PROMO
 
   ── 등급 카드 트레이드 (1871건, 가격 29 / 카드 1099) ─────────
     일판 디안시 ar psa10
@@ -74,12 +74,12 @@ INFO 새 카페 (공유 링크): 글 558건 중 장터 가격이 붙은 글 0건
     샤이니트레저 최저가 판매
       → 카드 X | 가격 X | -
 
-  ── 덱 트레이드 (787건, 가격 7 / 카드 208) ─────────
-    여러가지 우승,준우승덱,야도킹,코라이돈ex
-      → 코라이돈 | 가격 X | -
+  ── 덱 트레이드 (790건, 가격 7 / 카드 209) ─────────
+    마리의 오롱털 덱 팝니다
+      → 마리 | 가격 X | -
 
-  ── 띠부띠부실 거래소 (362건, 가격 33 / 카드 47) ─────────
-    (가격인하)아트윜 띠부씰 74개(중복포함) 일괄 판매해요!!
+  ── 띠부띠부실 거래소 (363건, 가격 33 / 카드 47) ─────────
+    띠부씰 일괄 판매 합니다
       → 카드 X | 가격 X | -
 
   ── 덱 판매/구매 (360건, 가격 1 / 카드 118) ─────────
