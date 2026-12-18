@@ -4,7 +4,7 @@ INFO   제외: 트레이드 후기 게시판 ('후기' 때문)
 INFO   장터 게시판: 트레이드 게시판(사용 안함) (B/T)
 INFO   장터 게시판: 싱글 트레이드(안심거래) (B/T)
 INFO 포켓몬카드 카페: 수집할 게시판 7개 — 싱글 카드 트레이드, 덱 트레이드, 등급 카드 트레이드, 미개봉 제품/카드용품 트레이드, 트레이드 만남의 광장, 트레이드 게시판(사용 안함), 싱글 트레이드(안심거래)
-INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
+INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
 INFO   가격 비슷한 값: {'cost': '0'}
   … 25건 처리  … 50건 처리  … 75건 처리  … 100건 처리  … 125건 처리  … 150건 처리  … 175건 처리  … 200건 처리  … 225건 처리  … 250건 처리  … 275건 처리  … 300건 처리  … 325건 처리  … 350건 처리  … 375건 처리  … 400건 처리  … 425건 처리INFO club=19480246 menu=169 page=2: 더 이상 글이 없습니다
   … 450건 처리  … 475건 처리  … 500건 처리  … 525건 처리INFO club=19480246 menu=200 page=2: 더 이상 글이 없습니다
@@ -41,49 +41,49 @@ INFO club=30418914 menu=53 page=1: 더 이상 글이 없습니다
   … 1550건 처리  … 1575건 처리  … 1600건 처리  … 1625건 처리  … 1650건 처리INFO club=30418914 menu=94 page=2: 더 이상 글이 없습니다
 INFO club=30418914 menu=49 page=2: 더 이상 글이 없습니다
 INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
-                                          포켓몬카드 카페: 새 글 24 / 갱신 519
-  카드마켓 카페: 새 글 151 / 갱신 408
-  새 카페 (공유 링크): 새 글 2 / 갱신 557
+                                          포켓몬카드 카페: 새 글 3 / 갱신 540
+  카드마켓 카페: 새 글 26 / 갱신 533
+  새 카페 (공유 링크): 새 글 0 / 갱신 559
 
-  누적: 매물 102,459건, 카드 49,052종, 가격 있는 글 2,311건
-  예제·후기 글 0건을 지웠습니다. (남은 매물 102,459건)
+  누적: 매물 102,794건, 카드 49,212종, 가격 있는 글 2,316건
+  예제·후기 글 0건을 지웠습니다. (남은 매물 102,794건)
 
-  전체 102,459건 · 게시판 15개
+  전체 102,794건 · 게시판 15개
 
-  ── 트레이드 게시판 (51060건, 가격 696 / 카드 22727) ─────────
-    퍼스트 파트너즈 1세대 ccg10 시퀀셜
-      → 카드 X | 가격 X | -
+  ── 트레이드 게시판 (51184건, 가격 700 / 카드 22781) ─────────
+    니벨아레나 니케, 브라운더스트 싸인 초대량 판매
+      → 벨 | 가격 X | -
 
-  ── 진행중인 카드 경매 (27470건, 가격 902 / 카드 14395) ─────────
-    (12/18마감)인페르노x 한글판 2박스(1)
-      → 카드 X | 가격 X | -
+  ── 진행중인 카드 경매 (27548건, 가격 902 / 카드 14440) ─────────
+    [12/19 마감] 한판 AR 10종
+      → 카드 X | 가격 X | AR
 
-  ── 종료된 카드 경매 (10512건, 가격 419 / 카드 5249) ─────────
-    (12/18 마감) 일판박스 4개 (흑염, 스칼렛ex, 백열, 배틀리전)
-      → 카드 X | 가격 X | -
+  ── 종료된 카드 경매 (10612건, 가격 420 / 카드 5295) ─────────
+    [12/18일 마감] 피카츄 2026 월드 챔피언쉽 프로모 싱글 천원경매
+      → 피카츄 | 가격 X | PROMO
 
-  ── 싱글 카드 트레이드 (8680건, 가격 78 / 카드 2671) ─────────
-    파동시커 일판 앱솔 + 기타 ar들
+  ── 싱글 카드 트레이드 (8706건, 가격 78 / 카드 2682) ─────────
+    코리아리그 직거래합니다.
       → 카드 X | 가격 X | -
 
   ── 등급 카드 트레이드 (1955건, 가격 30 / 카드 1150) ─────────
     레쿠쟈 vmax ur psa10 팝니다
       → 레쿠쟈 | 가격 X | VMAX
 
-  ── 미개봉 제품/카드용품 트레이드 (930건, 가격 13 / 카드 109) ─────────
-    일판 패러디임 트리거 배틀리전 판매
+  ── 미개봉 제품/카드용품 트레이드 (933건, 가격 13 / 카드 110) ─────────
+    퓨전아츠, 태그볼트 , 태그팀올스타즈 박스
+      → 카드 X | 가격 X | TAG
+
+  ── 덱 트레이드 (855건, 가격 7 / 카드 226) ─────────
+    드펄 고레어덱 코리 직거레로 급구합니다
       → 카드 X | 가격 X | -
 
-  ── 덱 트레이드 (854건, 가격 7 / 카드 226) ─────────
-    익펜 래지드래고 등 구매합니다(덱리 수정)
+  ── 덱 판매/구매 (375건, 가격 1 / 카드 123) ─────────
+    난한카 덱 팝니다 (ACE제외)
       → 카드 X | 가격 X | -
 
-  ── 덱 판매/구매 (373건, 가격 1 / 카드 123) ─────────
-    둔갑숨기 덱소스 구매합니다
-      → 카드 X | 가격 X | -
-
-  ── 띠부띠부실 거래소 (369건, 가격 35 / 카드 47) ─────────
-    55종 미개봉 30주년 아트웍 스페셜 띠부씰 판매
+  ── 띠부띠부실 거래소 (370건, 가격 35 / 카드 47) ─────────
+    각종 전종 띠부씰 일괄판매
       → 카드 X | 가격 X | -
 
   ── 트레이드 게시판(사용 안함) (150건, 가격 127 / 카드 21) ─────────
@@ -113,12 +113,12 @@ INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
 
   카드                                   중앙값        최저        최고    매물  추이
   ──────────────────────────────────────────────────────────────────────────────────
-  피카츄                                30만원         3만원     2,600만원    83  ▼ -81.8%
+  피카츄                                30만원         3만원     2,600만원    84  ▼ -81.8%
   피카츄 (일판)                        123만원       3.5만원       500만원    34  ▼ -98.1%
   리자몽                                72만원      8,000원     1,200만원    26  ▲ +703.5%
   피카츄 스페셜 아트 레어             1,000원      1,000원      1,000원    23  ─ +0.0%
+  피카츄 (한글)                        5.5만원         4만원         6만원    21  ▲ +26.3%
   뮤                                    16만원         4만원       300만원    20  ▲ +850.0%
-  피카츄 (한글)                        5.5만원         4만원         6만원    20  ▲ +89.5%
   레쿠쟈 (일판)                       47.5만원        30만원        65만원    16  ─   -
   잉어킹 (일판)                         26만원        16만원        32만원    15  ▼ -20.7%
   피카츄 프로모                        3.8만원         3만원       4.5만원    15  ─   -
