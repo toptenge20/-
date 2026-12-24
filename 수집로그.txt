@@ -4,7 +4,7 @@ INFO   제외: 트레이드 후기 게시판 ('후기' 때문)
 INFO   장터 게시판: 트레이드 게시판(사용 안함) (B/T)
 INFO   장터 게시판: 싱글 트레이드(안심거래) (B/T)
 INFO 포켓몬카드 카페: 수집할 게시판 7개 — 싱글 카드 트레이드, 덱 트레이드, 등급 카드 트레이드, 미개봉 제품/카드용품 트레이드, 트레이드 만남의 광장, 트레이드 게시판(사용 안함), 싱글 트레이드(안심거래)
-INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useSafetyPayment, writeDateTimestamp, writerNickname
+INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
 INFO   가격 비슷한 값: {'cost': '0'}
   … 25건 처리  … 50건 처리  … 75건 처리  … 100건 처리  … 125건 처리  … 150건 처리  … 175건 처리  … 200건 처리  … 225건 처리  … 250건 처리  … 275건 처리  … 300건 처리  … 325건 처리  … 350건 처리  … 375건 처리  … 400건 처리  … 425건 처리INFO club=19480246 menu=169 page=2: 더 이상 글이 없습니다
   … 450건 처리  … 475건 처리  … 500건 처리  … 525건 처리INFO club=19480246 menu=200 page=2: 더 이상 글이 없습니다
@@ -41,42 +41,42 @@ INFO club=30418914 menu=53 page=1: 더 이상 글이 없습니다
   … 1550건 처리  … 1575건 처리  … 1600건 처리  … 1625건 처리  … 1650건 처리INFO club=30418914 menu=94 page=2: 더 이상 글이 없습니다
 INFO club=30418914 menu=49 page=2: 더 이상 글이 없습니다
 INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
-                                          포켓몬카드 카페: 새 글 8 / 갱신 535
-  카드마켓 카페: 새 글 64 / 갱신 495
+                                          포켓몬카드 카페: 새 글 26 / 갱신 517
+  카드마켓 카페: 새 글 300 / 갱신 259
   새 카페 (공유 링크): 새 글 0 / 갱신 559
 
-  누적: 매물 105,969건, 카드 50,721종, 가격 있는 글 2,369건
-  예제·후기 글 0건을 지웠습니다. (남은 매물 105,969건)
+  누적: 매물 106,521건, 카드 50,973종, 가격 있는 글 2,384건
+  예제·후기 글 0건을 지웠습니다. (남은 매물 106,521건)
 
-  전체 105,969건 · 게시판 15개
+  전체 106,521건 · 게시판 15개
 
-  ── 트레이드 게시판 (52660건, 가격 711 / 카드 23378) ─────────
-    1996 일판 피카츄 psa10,1996 일판 파이리 psa10 팝니다
-      → 피카츄 | 가격 X | -
+  ── 트레이드 게시판 (52909건, 가격 714 / 카드 23475) ─────────
+    RR/ACE/AR/SR 카드 구매합니다
+      → 카드 X | 가격 X | SR
 
-  ── 진행중인 카드 경매 (28351건, 가격 928 / 카드 14875) ─────────
-    12/24 마감) 일판 광고지
+  ── 진행중인 카드 경매 (28491건, 가격 938 / 카드 14959) ─────────
+    (12/25 마감) 나루토 PU baocui 10 프리스틴 등급카드
       → 카드 X | 가격 X | -
 
-  ── 종료된 카드 경매 (11095건, 가격 435 / 카드 5534) ─────────
-    (12/23 마감) 슬리프 ar Brg9 등급카드 경매
-      → 카드 X | 가격 X | AR
+  ── 종료된 카드 경매 (11195건, 가격 437 / 카드 5586) ─────────
+    (12/24마감) 한글판 아세로라의 장난 sr+sar 세트 천원경매
+      → 아세로라 | 가격 X | SAR
 
-  ── 싱글 카드 트레이드 (8996건, 가격 79 / 카드 2758) ─────────
-    썬문 등 카드 판매합니다
+  ── 싱글 카드 트레이드 (9042건, 가격 79 / 카드 2772) ─────────
+    덱소스일괄25판매
       → 카드 X | 가격 X | -
 
-  ── 등급 카드 트레이드 (1998건, 가격 30 / 카드 1175) ─────────
-    [구매] 썸머 겟 피카츄 프로모 삽니다
-      → 피카츄 | 가격 X | PROMO
+  ── 등급 카드 트레이드 (2005건, 가격 30 / 카드 1179) ─────────
+    (가격인하) 일판 에브이 2010 홀로 psa10 교환 및 판매합니다
+      → 에브이 | 가격 X | V
 
-  ── 미개봉 제품/카드용품 트레이드 (971건, 가격 13 / 카드 114) ─────────
-    화이트플레어, 스텔라미라클, 메가브레이브, 스톰에메랄다 박스 정가판매
-      → 카드 X | 가격 X | BOX
-
-  ── 덱 트레이드 (882건, 가격 7 / 카드 239) ─────────
-    은칠완 약고레어 메루카 덱 팝니다
+  ── 미개봉 제품/카드용품 트레이드 (976건, 가격 13 / 카드 115) ─────────
+    메가심포니아  블랙볼트
       → 카드 X | 가격 X | -
+
+  ── 덱 트레이드 (887건, 가격 7 / 카드 241) ─────────
+    레지드래고, 가디안, 덱소스 구매합니다
+      → 가디안 | 가격 X | -
 
   ── 덱 판매/구매 (386건, 가격 1 / 카드 126) ─────────
     [가람아빠] 스탠다드 및 익스펜디드 덱소스 (저레어, 고레어, 몬볼, AR 등) / 최신 리그 완덱 판매
@@ -116,13 +116,13 @@ INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
   피카츄                                30만원         3만원     2,600만원    86  ▼ -81.8%
   피카츄 (일판)                        123만원       3.5만원       500만원    34  ▼ -98.1%
   리자몽                                72만원      8,000원     1,200만원    26  ▲ +703.5%
+  피카츄 (한글)                        5.5만원         4만원         6만원    23  ▲ +26.3%
   피카츄 스페셜 아트 레어             1,000원      1,000원      1,000원    23  ─ +0.0%
-  피카츄 (한글)                        5.5만원         4만원         6만원    22  ▲ +26.3%
   뮤                                    16만원         4만원       300만원    20  ▲ +850.0%
   레쿠쟈 (일판)                       47.5만원        30만원        65만원    16  ─   -
-  에브이 V (일판)                       17만원      1,000원      17.5만원    16  ─   -
   피카츄 프로모                        4.5만원         3만원        12만원    16  ─   -
   잉어킹 (일판)                         26만원        16만원        32만원    15  ▼ -20.7%
+  에브이 V (일판)                       17만원      1,000원      17.5만원    13  ─   -
   이브이 V                             225만원      4,000원       800만원    12  ▲ +257.3%
   레시라무 (일판)                       88만원        88만원        95만원    10  ▼ -7.4%
   리자몽 스페셜 아트 레어             55.5만원        55만원        56만원    10  ▼ -99.8%
