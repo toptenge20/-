@@ -4,7 +4,7 @@ INFO   제외: 트레이드 후기 게시판 ('후기' 때문)
 INFO   장터 게시판: 트레이드 게시판(사용 안함) (B/T)
 INFO   장터 게시판: 싱글 트레이드(안심거래) (B/T)
 INFO 포켓몬카드 카페: 수집할 게시판 7개 — 싱글 카드 트레이드, 덱 트레이드, 등급 카드 트레이드, 미개봉 제품/카드용품 트레이드, 트레이드 만남의 광장, 트레이드 게시판(사용 안함), 싱글 트레이드(안심거래)
-INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, restrictMenu, self, subject, useSafetyPayment, writeDateTimestamp, writerNickname
+INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
 INFO   가격 비슷한 값: {'cost': '0'}
   … 25건 처리  … 50건 처리  … 75건 처리  … 100건 처리  … 125건 처리  … 150건 처리  … 175건 처리  … 200건 처리  … 225건 처리  … 250건 처리  … 275건 처리  … 300건 처리  … 325건 처리  … 350건 처리  … 375건 처리  … 400건 처리  … 425건 처리INFO club=19480246 menu=169 page=2: 더 이상 글이 없습니다
   … 450건 처리  … 475건 처리  … 500건 처리  … 525건 처리INFO club=19480246 menu=200 page=2: 더 이상 글이 없습니다
@@ -41,46 +41,46 @@ INFO club=30418914 menu=53 page=1: 더 이상 글이 없습니다
   … 1550건 처리  … 1575건 처리  … 1600건 처리  … 1625건 처리  … 1650건 처리INFO club=30418914 menu=94 page=2: 더 이상 글이 없습니다
 INFO club=30418914 menu=49 page=2: 더 이상 글이 없습니다
 INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
-                                          포켓몬카드 카페: 새 글 7 / 갱신 536
-  카드마켓 카페: 새 글 59 / 갱신 500
+                                          포켓몬카드 카페: 새 글 32 / 갱신 511
+  카드마켓 카페: 새 글 145 / 갱신 414
   새 카페 (공유 링크): 새 글 0 / 갱신 559
 
-  누적: 매물 107,841건, 카드 51,613종, 가격 있는 글 2,405건
-  예제·후기 글 0건을 지웠습니다. (남은 매물 107,841건)
+  누적: 매물 108,018건, 카드 51,684종, 가격 있는 글 2,406건
+  예제·후기 글 0건을 지웠습니다. (남은 매물 108,018건)
 
-  전체 107,841건 · 게시판 15개
+  전체 108,018건 · 게시판 15개
 
-  ── 트레이드 게시판 (53539건, 가격 718 / 카드 23726) ─────────
-    크림슨 개굴닌자 brg9, 브이스타 리자몽,뮤츠 싱글
-      → 개굴닌자 | 가격 X | VSTAR
+  ── 트레이드 게시판 (53639건, 가격 718 / 카드 23765) ─────────
+    메가개굴닌자 mur psa 10 구매합니다
+      → 개굴닌자 | 가격 X | -
 
-  ── 진행중인 카드 경매 (28796건, 가격 951 / 카드 15107) ─────────
-    (12/27 마감) t1 에디션 리프트바운드 구마유시 넘버 
-      → 카드 X | 가격 X | -
+  ── 진행중인 카드 경매 (28839건, 가격 952 / 카드 15137) ─────────
+    (12.27 마감) 일판 PSA10 메가팬텀MA
+      → 팬텀 | 가격 X | -
 
   ── 종료된 카드 경매 (11395건, 가격 441 / 카드 5680) ─────────
     (12/26 마감) 태그팀 다크라이&블래키 1000원 경매
       → 다크라이 | 1,000원 | TAG
 
-  ── 싱글 카드 트레이드 (9171건, 가격 79 / 카드 2810) ─────────
-    오늘 수원 미니리그 전에 구합니다.
+  ── 싱글 카드 트레이드 (9190건, 가격 79 / 카드 2812) ─────────
+    30주년 카드판매
       → 카드 X | 가격 X | -
 
-  ── 등급 카드 트레이드 (2025건, 가격 30 / 카드 1188) ─────────
-    psa10 brg10 카드 정리합니다
+  ── 등급 카드 트레이드 (2033건, 가격 30 / 카드 1193) ─────────
+    brg 등카 정리중
       → 카드 X | 가격 X | -
 
-  ── 미개봉 제품/카드용품 트레이드 (993건, 가격 13 / 카드 117) ─────────
-    각종 프로모 팝니다
-      → 카드 X | 가격 X | PROMO
+  ── 미개봉 제품/카드용품 트레이드 (995건, 가격 13 / 카드 118) ─────────
+    2027 코리안리그 레쿠쟈 더블 덱케이스 캐링케이스 구매합니다
+      → 레쿠쟈 | 가격 X | -
 
-  ── 덱 트레이드 (903건, 가격 7 / 카드 245) ─────────
-    완덱 3개 판매합니다
+  ── 덱 트레이드 (906건, 가격 7 / 카드 246) ─────────
+    메가 몰드류 완덱 
       → 카드 X | 가격 X | -
 
-  ── 덱 판매/구매 (389건, 가격 1 / 카드 126) ─────────
-    [가람아빠] 스탠다드 및 익스펜디드 덱소스 (저레어, 고레어, 몬볼, AR 등) / 최신 리그 완덱 판매
-      → 카드 X | 가격 X | AR
+  ── 덱 판매/구매 (391건, 가격 1 / 카드 126) ─────────
+    [판매 완료] 드래펄트 덱 소스(고레어) 일괄 판매 합니다.
+      → 카드 X | 가격 X | -
 
   ── 띠부띠부실 거래소 (374건, 가격 35 / 카드 47) ─────────
     띠부씰23장 일괄
