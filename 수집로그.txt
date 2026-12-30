@@ -4,7 +4,7 @@ INFO   제외: 트레이드 후기 게시판 ('후기' 때문)
 INFO   장터 게시판: 트레이드 게시판(사용 안함) (B/T)
 INFO   장터 게시판: 싱글 트레이드(안심거래) (B/T)
 INFO 포켓몬카드 카페: 수집할 게시판 7개 — 싱글 카드 트레이드, 덱 트레이드, 등급 카드 트레이드, 미개봉 제품/카드용품 트레이드, 트레이드 만남의 광장, 트레이드 게시판(사용 안함), 싱글 트레이드(안심거래)
-INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
+INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
 INFO   가격 비슷한 값: {'cost': '0'}
   … 25건 처리  … 50건 처리  … 75건 처리  … 100건 처리  … 125건 처리  … 150건 처리  … 175건 처리  … 200건 처리  … 225건 처리  … 250건 처리  … 275건 처리  … 300건 처리  … 325건 처리  … 350건 처리  … 375건 처리  … 400건 처리  … 425건 처리INFO club=19480246 menu=169 page=2: 더 이상 글이 없습니다
   … 450건 처리  … 475건 처리  … 500건 처리  … 525건 처리INFO club=19480246 menu=200 page=2: 더 이상 글이 없습니다
@@ -41,49 +41,49 @@ INFO club=30418914 menu=53 page=1: 더 이상 글이 없습니다
   … 1550건 처리  … 1575건 처리  … 1600건 처리  … 1625건 처리  … 1650건 처리INFO club=30418914 menu=94 page=2: 더 이상 글이 없습니다
 INFO club=30418914 menu=49 page=2: 더 이상 글이 없습니다
 INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
-                                          포켓몬카드 카페: 새 글 4 / 갱신 539
-  카드마켓 카페: 새 글 25 / 갱신 534
+                                          포켓몬카드 카페: 새 글 29 / 갱신 514
+  카드마켓 카페: 새 글 180 / 갱신 379
   새 카페 (공유 링크): 새 글 0 / 갱신 559
 
-  누적: 매물 109,562건, 카드 52,424종, 가격 있는 글 2,436건
-  예제·후기 글 0건을 지웠습니다. (남은 매물 109,562건)
+  누적: 매물 109,888건, 카드 52,576종, 가격 있는 글 2,441건
+  예제·후기 글 0건을 지웠습니다. (남은 매물 109,888건)
 
-  전체 109,562건 · 게시판 15개
+  전체 109,888건 · 게시판 15개
 
-  ── 트레이드 게시판 (54307건, 가격 724 / 카드 24024) ─────────
-    한글판 박스 메가브레이브 메가심포니아 초전브레이커 인페르노 로켓단의영광 사이버저지 메가드림
-      → 로켓단 | 가격 X | BOX
+  ── 트레이드 게시판 (54507건, 가격 726 / 카드 24111) ─────────
+    일판 AR 판매
+      → 카드 X | 가격 X | AR
 
-  ── 진행중인 카드 경매 (29227건, 가격 965 / 카드 15340) ─────────
-    (12/30 마감) 유희왕 러시듀얼 리미티드 팩 리마스터 에디션 무중복 일괄(울패레 9종+울레 37종)
-      → 카드 X | 가격 X | -
+  ── 진행중인 카드 경매 (29311건, 가격 968 / 카드 15382) ─────────
+    [12/30마감] XY 덱프로모 리자몽 싱글
+      → 리자몽 | 가격 X | PROMO
 
   ── 종료된 카드 경매 (11695건, 가격 452 / 카드 5827) ─────────
     (12/29 마감) 일판 올드백 1996 발챙이 1000원 경매
       → 카드 X | 1,000원 | -
 
-  ── 싱글 카드 트레이드 (9334건, 가격 79 / 카드 2845) ─────────
-    일반카드 장작 구매합니다
+  ── 싱글 카드 트레이드 (9365건, 가격 79 / 카드 2853) ─────────
+    30주년 복각 외 다양한 고레어 싱글카드 다수 판매합니다 
       → 카드 X | 가격 X | -
 
-  ── 등급 카드 트레이드 (2046건, 가격 30 / 카드 1200) ─────────
-    psa10 메가드림 피카츄, 님피아v 특일, 레쿠쟈csr, 후쿠오카 피카츄 
-      → 피카츄 | 가격 X | V
+  ── 등급 카드 트레이드 (2049건, 가격 30 / 카드 1201) ─────────
+    레쿠쟈 vmax HR brg10 팔아봐요
+      → 레쿠쟈 | 가격 X | VMAX
 
-  ── 미개봉 제품/카드용품 트레이드 (1007건, 가격 13 / 카드 120) ─────────
-    포켓몬 카드 게임 클래식 서플라이 일부 및 매트 일괄판매합니다
+  ── 미개봉 제품/카드용품 트레이드 (1011건, 가격 13 / 카드 120) ─────────
+    코리안리그 덱케이스,미니리그 틴케이스 판매
       → 카드 X | 가격 X | -
 
-  ── 덱 트레이드 (921건, 가격 7 / 카드 249) ─────────
-    익팬 퓨전 메로엣타 판매합니다
+  ── 덱 트레이드 (922건, 가격 7 / 카드 249) ─────────
+    덱판매 (매캥 조로아크 , 축장, 드래펄트) 
       → 카드 X | 가격 X | -
 
-  ── 덱 판매/구매 (395건, 가격 1 / 카드 126) ─────────
-    조타구, 브리두라스 완덱 판매합니다
+  ── 덱 판매/구매 (397건, 가격 1 / 카드 127) ─────────
+    드래펄드 . 축장 . 조로아크 (매캥)
       → 카드 X | 가격 X | -
 
-  ── 띠부띠부실 거래소 (374건, 가격 35 / 카드 47) ─────────
-    띠부씰23장 일괄
+  ── 띠부띠부실 거래소 (375건, 가격 35 / 카드 47) ─────────
+    띠부씰 일괄 판매합니다
       → 카드 X | 가격 X | -
 
   ── 트레이드 게시판(사용 안함) (150건, 가격 127 / 카드 21) ─────────
