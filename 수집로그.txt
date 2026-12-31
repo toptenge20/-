@@ -4,7 +4,7 @@ INFO   제외: 트레이드 후기 게시판 ('후기' 때문)
 INFO   장터 게시판: 트레이드 게시판(사용 안함) (B/T)
 INFO   장터 게시판: 싱글 트레이드(안심거래) (B/T)
 INFO 포켓몬카드 카페: 수집할 게시판 7개 — 싱글 카드 트레이드, 덱 트레이드, 등급 카드 트레이드, 미개봉 제품/카드용품 트레이드, 트레이드 만남의 광장, 트레이드 게시판(사용 안함), 싱글 트레이드(안심거래)
-INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, lastCommentedTimestamp, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
+INFO 글 목록 항목이 가진 값: articleId, attachCalendar, attachFile, attachGpx, attachImage, attachLink, attachMap, attachMovie, attachMusic, attachPoll, blindArticle, blogScrap, boardType, cafeId, commentCount, cost, delParent, enableComment, enableRecommendation, escrow, formattedCost, hasNewComment, headId, headName, imageAttachCount, likeItCount, marketArticle, maskedMemberId, memberKey, memberLevel, memberLevelIconId, memberLevelIconUrl, memberLiked, menuId, menuName, menuType, newArticle, nfleaMarketSale, onSale, openArticle, popular, productSale, profileImage, readCount, refArticleCount, refArticleId, replyArticle, replyListOrder, representImage, representImageType, restrictMenu, self, subject, useHead, useSafetyPayment, writeDateTimestamp, writerNickname
 INFO   가격 비슷한 값: {'cost': '0'}
   … 25건 처리  … 50건 처리  … 75건 처리  … 100건 처리  … 125건 처리  … 150건 처리  … 175건 처리  … 200건 처리  … 225건 처리  … 250건 처리  … 275건 처리  … 300건 처리  … 325건 처리  … 350건 처리  … 375건 처리  … 400건 처리  … 425건 처리INFO club=19480246 menu=169 page=2: 더 이상 글이 없습니다
   … 450건 처리  … 475건 처리  … 500건 처리  … 525건 처리INFO club=19480246 menu=200 page=2: 더 이상 글이 없습니다
@@ -41,42 +41,42 @@ INFO club=30418914 menu=53 page=1: 더 이상 글이 없습니다
   … 1550건 처리  … 1575건 처리  … 1600건 처리  … 1625건 처리  … 1650건 처리INFO club=30418914 menu=94 page=2: 더 이상 글이 없습니다
 INFO club=30418914 menu=49 page=2: 더 이상 글이 없습니다
 INFO 새 카페 (공유 링크): 글 559건 중 장터 가격이 붙은 글 0건
-                                          포켓몬카드 카페: 새 글 12 / 갱신 531
-  카드마켓 카페: 새 글 119 / 갱신 440
-  새 카페 (공유 링크): 새 글 0 / 갱신 559
+                                          포켓몬카드 카페: 새 글 38 / 갱신 505
+  카드마켓 카페: 새 글 265 / 갱신 294
+  새 카페 (공유 링크): 새 글 1 / 갱신 558
 
-  누적: 매물 110,340건, 카드 52,794종, 가격 있는 글 2,446건
-  예제·후기 글 0건을 지웠습니다. (남은 매물 110,340건)
+  누적: 매물 110,644건, 카드 52,924종, 가격 있는 글 2,452건
+  예제·후기 글 0건을 지웠습니다. (남은 매물 110,644건)
 
-  전체 110,340건 · 게시판 15개
+  전체 110,644건 · 게시판 15개
 
-  ── 트레이드 게시판 (54729건, 가격 727 / 카드 24193) ─────────
-    한글판 심쿵 님피아 brg 10
-      → 님피아 | 가격 X | -
-
-  ── 진행중인 카드 경매 (29396건, 가격 968 / 카드 15422) ─────────
-    (12/31 마감) 원피스 골드 트럼프 카드 (밀짚모자 일당)
+  ── 트레이드 게시판 (54829건, 가격 729 / 카드 24240) ─────────
+    판매중입니다 적당한 흥정가능~
       → 카드 X | 가격 X | -
 
-  ── 종료된 카드 경매 (11795건, 가격 455 / 카드 5878) ─────────
-    (12/30 마감) 한판 블볼 화플
-      → 카드 X | 가격 X | -
+  ── 진행중인 카드 경매 (29497건, 가격 971 / 카드 15488) ─────────
+    메가팬텀 sar psa 10
+      → 팬텀 | 가격 X | SAR
 
-  ── 싱글 카드 트레이드 (9395건, 가격 80 / 카드 2862) ─────────
-    메루카z sar, 메탕 몬볼, 메탕구 몬볼 구매합니다.
-      → 카드 X | 가격 X | SAR
+  ── 종료된 카드 경매 (11860건, 가격 456 / 카드 5913) ─────────
+    (12/31마감) 일판 낱개팩 11팩 (v스타유니버스, 흑염의지배자, 스칼렛ex., 로켓단의영광,메가브레이브, 메가심포니아)
+      → 로켓단 | 가격 X | V
 
-  ── 등급 카드 트레이드 (2057건, 가격 30 / 카드 1207) ─────────
-    (가격인하) Psa10 2010 에브이 홀로 판매 및 교환합니다
-      → 에브이 | 가격 X | V
+  ── 싱글 카드 트레이드 (9426건, 가격 80 / 카드 2873) ─────────
+    축제장단덱, 사진 속 다크라이, 랜드로스 판매하고 덱소스 구해봅니다.
+      → 다크라이 | 가격 X | -
+
+  ── 등급 카드 트레이드 (2062건, 가격 30 / 카드 1210) ─────────
+    2000 블랙스타 뮤츠 프로모 구합니다
+      → 뮤츠 | 가격 X | PROMO
 
   ── 미개봉 제품/카드용품 트레이드 (1014건, 가격 13 / 카드 121) ─────────
     포켓몬센터 에브이 & 블래키 매트
       → 에브이 | 가격 X | V
 
-  ── 덱 트레이드 (926건, 가격 7 / 카드 250) ─────────
-    로켓단의 뮤츠 덱 소스 및 후딘 덱 소스
-      → 로켓단 | 가격 X | -
+  ── 덱 트레이드 (928건, 가격 7 / 카드 250) ─────────
+    조로아크덱 및 추가 파츠
+      → 카드 X | 가격 X | -
 
   ── 덱 판매/구매 (397건, 가격 1 / 카드 127) ─────────
     드래펄드 . 축장 . 조로아크 (매캥)
